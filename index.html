@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Astrology & Horoscope</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="header">
+    <div class="logo">
+        <i class="fa-solid fa-moon"></i>
+        <span>Astro<span>logy</span></span>
+    </div>
+
+    <nav class="navbar" id="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#zodiac">Zodiac</a>
+        <a href="#services">Services</a>
+        <a href="#horoscope">Horoscope</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="menu-btn" id="menuBtn">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <p class="small-title">
+            ✨ Discover Your Cosmic Path ✨
+        </p>
+
+        <h1>
+            Unlock The Secrets
+            <span>Of Your Stars</span>
+        </h1>
+
+        <p>
+            Get personalized astrology readings, horoscope predictions,
+            tarot guidance and spiritual insights from experienced astrology.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#booking" class="btn">
+                Book Consultation
+            </a>
+
+            <a href="#zodiac" class="btn outline-btn">
+                Explore Zodiac
+            </a>
+        </div>
+
+    </div>
+
+    <div class="hero-moon">
+        <div class="moon">
+            <i class="fa-solid fa-moon"></i>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- ================= STATS ================= -->
+
+<section class="stats">
+
+    <div class="stat-box">
+        <i class="fa-solid fa-user-astronaut"></i>
+        <h3>15K+</h3>
+        <p>Happy Clients</p>
+    </div>
+
+    <div class="stat-box">
+        <i class="fa-solid fa-star"></i>
+        <h3>10+</h3>
+        <p>Years Experience</p>
+    </div>
+
+    <div class="stat-box">
+        <i class="fa-solid fa-compass"></i>
+        <h3>25K+</h3>
+        <p>Readings</p>
+    </div>
+
+    <div class="stat-box">
+        <i class="fa-solid fa-heart"></i>
+        <h3>98%</h3>
+        <p>Client Satisfaction</p>
+    </div>
+
+</section>
+
+
+<!-- ================= ABOUT ================= -->
+
+<section class="about section" id="about">
+
+    <div class="about-image">
+        <div class="about-card">
+            <i class="fa-solid fa-star"></i>
+            <h3>Ancient Wisdom</h3>
+            <p>Modern Guidance</p>
+        </div>
+    </div>
+
+    <div class="about-content">
+
+        <p class="section-tag">ABOUT ASTROLOGY</p>
+
+        <h2>
+            Your Journey Is Written
+            <span>Among The Stars</span>
+        </h2>
+
+        <p>
+            Astrology is an ancient science that helps us understand
+            ourselves and the world around us. Our expert astrology
+            combine traditional Vedic astrology with modern insights
+            to help you make better decisions.
+        </p>
+
+        <div class="about-list">
+
+            <div>
+                <i class="fa-solid fa-check"></i>
+                <span>Vedic Astrology</span>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-check"></i>
+                <span>Personalized Horoscope</span>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-check"></i>
+                <span>Love & Relationship Guidance</span>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-check"></i>
+                <span>Career & Business Prediction</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ZODIAC ================= -->
+
+<section class="zodiac section" id="zodiac">
+
+    <div class="section-heading">
+        <p class="section-tag">ZODIAC SIGNS</p>
+
+        <h2>
+            Explore Your <span>Zodiac</span>
+        </h2>
+
+        <p>
+            Select your zodiac sign and discover what the stars have
+            planned for you.
+        </p>
+    </div>
+
+    <div class="zodiac-grid">
+
+        <div class="zodiac-card" onclick="showZodiac('Aries')">
+            <div class="zodiac-icon">♈</div>
+            <h3>Aries</h3>
+            <p>Mar 21 - Apr 19</p>
+        </div>
+
+        <div class="zodiac-card" onclick="showZodiac('Taurus')">
+            <div class="zodiac-icon">♉</div>
+            <h3>Taurus</h3>
+            <p>Apr 20 - May 20</p>
+        </div>
+
+        <div class="zodiac-card" onclick="showZodiac('Gemini')">
+            <div class="zodiac-icon">♊</div>
+            <h3>Gemini</h3>
+            <p>May 21 - Jun 20</p>
+        </div>
+
+        <div class="zodiac-card" onclick="showZodiac('Cancer')">
+            <div class="zodiac-icon">♋</div>
+            <h3>Cancer</h3>
+            <p>Jun 21 - Jul 22</p>
+        </div>
+
+        <div class="zodiac-card" onclick="showZodiac('Leo')">
+            <div class="zodiac-icon">♌</div>
+            <h3>Leo</h3>
+            <p>Jul 23 - Aug 22</p>
+        </div>
+
+        <div class="zodiac-card" onclick="showZodiac('Virgo')">
+            <div class="zodiac-icon">♍</div>
+            <h3>Virgo</h3>
+            <p>Aug 23 - Sep 22</p>
+        </div>
+
+        <div class="zodiac-card" onclick="showZodiac('Libra')">
+            <div class="zodiac-icon">♎</div>
+            <h3>Libra</h3>
+            <p>Sep 23 - Oct 22</p>
+        </div>
+
+        <div class="zodiac-card" onclick="showZodiac('Scorpio')">
+            <div class="zodiac-icon">♏</div>
+            <h3>Scorpio</h3>
+            <p>Oct 23 - Nov 21</p>
+        </div>
+
+        <div class="zodiac-card" onclick="showZodiac('Sagittarius')">
+            <div class="zodiac-icon">♐</div>
+            <h3>Sagittarius</h3>
+            <p>Nov 22 - Dec 21</p>
+        </div>
+
+        <div class="zodiac-card" onclick="showZodiac('Capricorn')">
+            <div class="zodiac-icon">♑</div>
+            <h3>Capricorn</h3>
+            <p>Dec 22 - Jan 19</p>
+        </div>
+
+        <div class="zodiac-card" onclick="showZodiac('Aquarius')">
+            <div class="zodiac-icon">♒</div>
+            <h3>Aquarius</h3>
+            <p>Jan 20 - Feb 18</p>
+        </div>
+
+        <div class="zodiac-card" onclick="showZodiac('Pisces')">
+            <div class="zodiac-icon">♓</div>
+            <h3>Pisces</h3>
+            <p>Feb 19 - Mar 20</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SERVICES ================= -->
+
+<section class="services section" id="services">
+
+    <div class="section-heading">
+        <p class="section-tag">OUR SERVICES</p>
+
+        <h2>
+            Guidance For Every
+            <span>Chapter Of Life</span>
+        </h2>
+    </div>
+
+    <div class="service-grid">
+
+        <div class="service-card">
+            <div class="service-icon">
+                <i class="fa-solid fa-sun"></i>
+            </div>
+
+            <h3>Birth Chart</h3>
+
+            <p>
+                Discover your personality, strengths and life path
+                through your personalized birth chart.
+            </p>
+
+            <a href="#booking">Learn More →</a>
+        </div>
+
+
+        <div class="service-card">
+            <div class="service-icon">
+                <i class="fa-solid fa-heart"></i>
+            </div>
+
+            <h3>Astrology</h3>
+
+            <p>
+                Understand relationship compatibility and discover
+                insights about your romantic future.
+            </p>
+
+            <a href="#booking">Learn More →</a>
+        </div>
+
+
+        <div class="service-card">
+            <div class="service-icon">
+                <i class="fa-solid fa-briefcase"></i>
+            </div>
+
+            <h3>Career Guidance</h3>
+
+            <p>
+                Find the right career direction and identify
+                opportunities hidden in your birth chart.
+            </p>
+
+            <a href="#booking">Learn More →</a>
+        </div>
+
+
+        <div class="service-card">
+            <div class="service-icon">
+                <i class="fa-solid fa-clover"></i>
+            </div>
+
+            <h3>Numerology</h3>
+
+            <p>
+                Learn how numbers influence your personality,
+                decisions and life journey.
+            </p>
+
+            <a href="#booking">Learn More →</a>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= HOROSCOPE ================= -->
+
+<section class="horoscope section" id="horoscope">
+
+    <div class="section-heading">
+        <p class="section-tag">DAILY ASTROLOGY</p>
+
+        <h2>
+            What Do The Stars Say
+            <span>Today?</span>
+        </h2>
+    </div>
+
+    <div class="horoscope-box">
+
+        <div class="horoscope-sign">
+            <span id="selectedSign">♈</span>
+            <h3 id="selectedName">Aries</h3>
+        </div>
+
+        <div class="horoscope-text">
+            <h3>Today's Prediction</h3>
+
+            <p id="prediction">
+                Today is a good day to focus on your goals.
+                Trust your instincts and take confident steps
+                toward your dreams.
+            </p>
+
+            <div class="prediction-info">
+
+                <div>
+                    <strong>Lucky Number</strong>
+                    <span>7</span>
+                </div>
+
+                <div>
+                    <strong>Lucky Time</strong>
+                    <span>10:30 AM</span>
+                </div>
+
+                <div>
+                    <strong>Energy</strong>
+                    <span>High</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ASTROLOGER ================= -->
+
+<section class="astrologer section">
+
+    <div class="astrologer-content">
+
+        <p class="section-tag">MEET YOUR ASTROLOGY</p>
+
+        <h2>
+            Guidance From
+            <span>Experience</span>
+        </h2>
+
+        <p>
+            Meet our experienced astrologer who has helped thousands
+            of people find clarity in love, career, finance and life.
+        </p>
+
+        <div class="expert-details">
+
+            <div>
+                <i class="fa-solid fa-award"></i>
+                <span>10+ Years Experience</span>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-users"></i>
+                <span>15,000+ Consultations</span>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-star"></i>
+                <span>4.9/5 Client Rating</span>
+            </div>
+
+        </div>
+
+        <a href="#booking" class="btn">
+            Talk To Astrology
+        </a>
+
+    </div>
+
+    <div class="astrologer-photo">
+
+        <div class="expert-circle">
+            <i class="fa-solid fa-user-tie"></i>
+        </div>
+
+        <h3>Ritu Sharma</h3>
+        <p>Vedic Astrology & Tarot Reader</p>
+
+    </div>
+
+</section>
+
+
+<!-- ================= BOOKING ================= -->
+
+<section class="booking section" id="booking">
+
+    <div class="section-heading">
+        <p class="section-tag">BOOK A CONSULTATION</p>
+
+        <h2>
+            Let's Discover Your
+            <span>Cosmic Path</span>
+        </h2>
+    </div>
+
+    <form id="bookingForm">
+
+        <div class="input-row">
+
+            <div class="input-box">
+                <label>Your Name</label>
+                <input type="text"
+                       id="name"
+                       placeholder="Enter your name"
+                       required>
+            </div>
+
+            <div class="input-box">
+                <label>Email</label>
+                <input type="email"
+                       id="email"
+                       placeholder="Enter your email"
+                       required>
+            </div>
+
+        </div>
+
+
+        <div class="input-row">
+
+            <div class="input-box">
+                <label>Phone</label>
+                <input type="tel"
+                       id="phone"
+                       placeholder="Enter phone number"
+                       required>
+            </div>
+
+            <div class="input-box">
+
+                <label>Service</label>
+
+                <select id="service" required>
+
+                    <option value="">
+                        Select Service
+                    </option>
+
+                    <option>
+                        Birth Chart
+                    </option>
+
+                    <option>
+                        Love & Marriage
+                    </option>
+
+                    <option>
+                        Career Guidance
+                    </option>
+
+                    <option>
+                        Numerology
+                    </option>
+
+                    <option>
+                        Tarot Reading
+                    </option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+
+        <div class="input-box">
+
+            <label>Your Message</label>
+
+            <textarea id="message"
+                      rows="5"
+                      placeholder="Tell us what you would like guidance about..."></textarea>
+
+        </div>
+
+        <button type="submit" class="btn">
+            Book Consultation
+        </button>
+
+    </form>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer" id="contact">
+
+    <div class="footer-content">
+
+        <div class="footer-box">
+
+            <div class="logo">
+                <i class="fa-solid fa-moon"></i>
+                <span>Astro<span>Logy</span></span>
+            </div>
+
+            <p>
+                Your trusted destination for astrology,
+                horoscope and spiritual guidance.
+            </p>
+
+            <div class="social">
+
+                <a href="#">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-box">
+
+            <h3>Quick Links</h3>
+
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#zodiac">Zodiac</a>
+            <a href="#services">Services</a>
+
+        </div>
+
+
+        <div class="footer-box">
+
+            <h3>Services</h3>
+
+            <a href="#booking">Birth Chart</a>
+            <a href="#booking">Love Astrology</a>
+            <a href="#booking">Career Astrology</a>
+            <a href="#booking">Numerology</a>
+
+        </div>
+
+
+        <div class="footer-box">
+
+            <h3>Contact</h3>
+
+            <p>
+                <i class="fa-solid fa-location-dot"></i>
+                New Delhi, India
+            </p>
+
+            <p>
+                <i class="fa-solid fa-phone"></i>
+                +91 98765 43210
+            </p>
+
+            <p>
+                <i class="fa-solid fa-envelope"></i>
+                hello@astrojyoti.com
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © 2026 Astrology. All Rights Reserved.
+    </div>
+
+</footer>
+
+
+<!-- Zodiac Popup -->
+
+<div class="popup" id="popup">
+
+    <div class="popup-content">
+
+        <button class="close" onclick="closePopup()">
+            ×
+        </button>
+
+        <div id="popupIcon">♈</div>
+
+        <h2 id="popupTitle">Aries</h2>
+
+        <p id="popupText">
+            Your zodiac prediction will appear here.
+        </p>
+
+        <button class="btn" onclick="closePopup()">
+            Continue
+        </button>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
